@@ -72,6 +72,10 @@ version 2 (version 1 records simply load as unscheduled).
 Only one operation runs at a time per Host process, and a malformed state file is
 moved aside (`state.json.corrupt-<timestamp>`) instead of overwritten.
 
+## Compatibility
+
+Requires DSH `>=0.2.1-rc.2 <0.3.0-0`, declared as `engines.dsh` in `package.json` so the plugin market can show a real compatibility verdict instead of "unknown".
+
 ## Install
 
 ```
